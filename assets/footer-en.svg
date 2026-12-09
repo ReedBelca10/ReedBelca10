@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="“I think algorithms can rewrite the world.” — Caleb Adjeoda">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="1200" height="108" role="img" aria-label="“I think algorithms can rewrite the world.” — Caleb Adjeoda">
   <defs>
     <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B111A" />
-      <stop offset="55%" stop-color="#161E29" />
-      <stop offset="100%" stop-color="#292F36" />
-    </linearGradient>
-    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.25" />
-      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0.25" />
+      <stop offset="0%" stop-color="#0D131D" />
+      <stop offset="55%" stop-color="#17202B" />
+      <stop offset="100%" stop-color="#252C35" />
     </linearGradient>
     <radialGradient id="fGlow" cx="50%" cy="50%" r="45%">
-      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.1" />
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#00D9FF" stop-opacity="0" />
     </radialGradient>
     <clipPath id="fClip">
-      <rect x="4" y="4" width="1192" height="108" rx="16" />
+      <rect x="0" y="0" width="1200" height="108" rx="14" />
     </clipPath>
   </defs>
   <style>
@@ -27,18 +22,15 @@
     }
   </style>
 
-  <rect x="4" y="4" width="1192" height="108" rx="16" fill="url(#fBg)" />
   <g clip-path="url(#fClip)">
-    <ellipse cx="600" cy="58" rx="440" ry="70" fill="url(#fGlow)" />
-    <path d="M 0 18 Q 300 40, 600 18 T 1200 18 L 1200 0 L 0 0 Z" fill="#00D9FF" fill-opacity="0.06" />
+    <rect x="0" y="0" width="1200" height="108" fill="url(#fBg)" />
+    <ellipse cx="600" cy="54" rx="440" ry="70" fill="url(#fGlow)" />
   </g>
 
-  <text x="600" y="54" text-anchor="middle" class="sans" font-size="19" font-style="italic" font-weight="500" fill="#F1F5F9">
+  <text x="600" y="50" text-anchor="middle" class="sans" font-size="19.5" font-style="italic" font-weight="500" fill="#F1F5F9">
     “I think algorithms can rewrite the world.”
   </text>
-  <text x="600" y="82" text-anchor="middle" class="mono" font-size="12" letter-spacing="2" fill="#00D9FF" fill-opacity="0.85">
+  <text x="600" y="79" text-anchor="middle" class="mono" font-size="12" letter-spacing="2" fill="#00D9FF" fill-opacity="0.9">
     — CALEB ADJEODA
   </text>
-
-  <rect x="4" y="4" width="1192" height="108" rx="16" fill="none" stroke="url(#fBorder)" stroke-width="1.2" />
 </svg>
